@@ -1,5 +1,3 @@
-# Game Constants
-
 This guide covers the implementation and usage of game constants within `hexgate`.
 
 > Hexgate is still a work in progress, do not consider anything as "stable" until `v1.0.0` is released.
