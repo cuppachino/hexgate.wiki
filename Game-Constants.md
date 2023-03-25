@@ -1,6 +1,4 @@
-This guide covers the implementation and usage of game constants within `hexgate`.
-
-> Hexgate is still a work in progress, do not consider anything as "stable" until `v1.0.0` is released.
+This guide covers the implementation and usage of game constants within Hexgate.
 
 ## 🤔 What is a Game Constant?
 
@@ -24,7 +22,7 @@ export default CONTENT
 
 ## ⚒️ Generated TypeScript
 
-Out of the box, `hexgate` provides a flexible type layer around game constants. All properties are transformed into a `UnionLiteral` between the literal type and a fallback primitive type. This lets you use intellisense to find the type you need without referencing external docs or websites, and it doesn't force you to use literal values.
+Out of the box, Hexgate provides a flexible type layer around game constants. All properties are transformed into a `UnionLiteral` between the literal type and a fallback primitive type. This lets you use intellisense to find the type you need without referencing external docs or websites, and it doesn't force you to use literal values.
 
 ### Under the Hood
 
@@ -59,7 +57,7 @@ export declare namespace GameType {
 }
 ```
 
-Kinda weird, huh? This "shape" of namespace was chosen for all game constants by `hexgate` for several reasons:
+Kinda weird, huh? This "shape" of namespace was chosen for all game constants by Hexgate for several reasons:
 
 1. We can avoid exporting a unique type for every constant (there are 85 queue types alone!)
 2. We can ease dto models by using these types with generic type parameters.
