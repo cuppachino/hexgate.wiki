@@ -93,7 +93,7 @@ type AnyGameType = Combine<GameType.Props>
 ```
 
 ```
-type LikeGameType = {
+type AnyGameType = {
   gametype: GameType.Gametype;
   description: GameType.Description;
 }
