@@ -78,52 +78,47 @@ For each `namespace {NAME}`, the `Props` interface contains all properties of th
 import type { Combine } from '@cuppachino/hexgate'
 import type { GameType } from 'hexgate'
 
+/// type _AnyGameType = GameType.Props<GameType.Gametype, GameType.Description> 
 type _AnyGameType = GameType.Props
-```
-
-```
-type _AnyGameType = GameType.Props<GameType.Gametype, GameType.Description> 
 ```
 
 ```ts
 import type { Combine } from '@cuppachino/hexgate'
 import type { GameType } from 'hexgate'
 
+/// type AnyGameType = {
+///   gametype: GameType.Gametype;
+///   description: GameType.Description;
+/// }
 type AnyGameType = Combine<GameType.Props>
-```
-
-```
-type AnyGameType = {
-  gametype: GameType.Gametype;
-  description: GameType.Description;
-}
 ```
 
 ### Example 2. Match any GameType where `gametype` is "CUSTOM_GAME"
 
 ```ts
+/// type LikeCustomGameType = {
+///   gametype: "CUSTOM_GAME";
+///   description: GameType.Description;
+/// }
 type LikeCustomGameType = Combine<GameType.Props<'CUSTOM_GAME'>>
-```
-```
-type LikeCustomGameType = {
-  gametype: "CUSTOM_GAME";
-  description: GameType.Description;
-}
 ```
 
 ### Example 3. Infer the rest of a GameType from a known `gametype` or known `description`
 
 ```ts
+/// type CustomGameType = {
+///   gametype: "CUSTOM_GAME";
+///   description: "Custom games";
+/// }
 type CustomGameType = Combine<GameType.ByGametype<"CUSTOM_GAME">>
 ```
+
 ```ts
+/// type CustomGameType = {
+///   gametype: "CUSTOM_GAME";
+///   description: "Custom games";
+/// }
 type CustomGameType = Combine<GameType.ByDescription<"Custom games">>
-```
-```
-type CustomGameType = {
-  gametype: "CUSTOM_GAME";
-  description: "Custom games";
-}
 ```
 
 ### 😌 Phew... you made it to the end.
