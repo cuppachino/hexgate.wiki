@@ -59,9 +59,9 @@ export declare namespace GameType {
 
 Kinda weird, huh? This "shape" of namespace was chosen for all game constants by Hexgate for several reasons:
 
-1. We can avoid exporting a unique type for every constant (there are 85 queue types alone!)
-2. We can ease dto models by using these types with generic type parameters.
-3. `hexgate` strongly biases composition over inheritance.
+1. This allows us to avoid exporting a unique type for every constant (there are 85 queue types alone!)
+2. This gives us an interface representation of each data type.
+3. This improves readability of the code its used in, as it brings context into view of the developer.
 
 ## 📚 In Practice
 
