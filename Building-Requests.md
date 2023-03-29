@@ -3,6 +3,7 @@
 
 ```ts
 import { auth, poll, Hexgate } from "hexgate"
+import type { UnwrapResponse } from "hexgate"
 
 const credentials = await poll(auth)
 const hexgate = new Hexgate(credentials)
