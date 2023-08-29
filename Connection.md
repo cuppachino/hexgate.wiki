@@ -1,6 +1,6 @@
 # Connection
 
-[`Connection`](https://github.com/cuppachino/hexgate/src/modules/connection/index.ts) is an abstraction on top of `Hexgate` & `LcuClient`. It quietly handles authentication and connection with the Lcu.
+[`Connection`](https://github.com/cuppachino/hexgate/tree/main/src/modules/connection/index.ts) is an abstraction on top of `Hexgate` & `LcuClient`. It quietly handles authentication and connection with the Lcu.
 
 ## Event Summary
 
