@@ -50,7 +50,7 @@ new Connection({
 
 ## Recipe Usage
 
-Pass a [`RecipeFn`](https://github.com/cuppachino/hexgate/src/types/hexgate/recipe.ts) returned by [`createRecipe`](https://github.com/cuppachino/hexgate/src/modules/hexgate/recipe.ts) or define a `createRecipe` method in your config. You may use either one, or none, but not both.
+Pass a [`RecipeFn`](https://github.com/cuppachino/hexgate/tree/main/src/types/hexgate/recipe.ts) returned by [`createRecipe`](https://github.com/cuppachino/hexgate/tree/main/src/modules/hexgate/recipe.ts) or define a `createRecipe` method in your config. You may use either one, or none, but not both.
 
 #### method option
 
@@ -104,7 +104,7 @@ client.connect()
 
 ### logger
 
-Use any logger that extends [`BaseLogger`](https://github.com/cuppachino/hexgate/src/types/base-logger.ts). I would recommend [`pino`](https://github.com/pinojs/pino).
+Use any logger that extends [`BaseLogger`](https://github.com/cuppachino/hexgate/tree/main/src/types/base-logger.ts). I would recommend [`pino`](https://github.com/pinojs/pino).
 
 Defaults to built-in `console`.
 
