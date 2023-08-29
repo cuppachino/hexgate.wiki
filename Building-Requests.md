@@ -1,14 +1,19 @@
-# TO BE WRITTEN
+# Building Requests
 
-
+First create a `Hexgate` instance.
 ```ts
 import { auth, poll, Hexgate } from "hexgate"
 import type { UnwrapResponse } from "hexgate"
 
 const credentials = await poll(auth)
 const hexgate = new Hexgate(credentials)
+```
 
-/// Get the current summoner
+## Examples
+
+### Get the current summoner
+
+```ts
 const getCurrentSummoner = hexgate
     .build('/lol-summoner/v1/current-summoner')
     .method('get')
@@ -17,7 +22,12 @@ const getCurrentSummoner = hexgate
 const mySummoner = (await getCurrentSummoner())
     .data satisfies UnwrapResponse<'GetLolSummonerV1CurrentSummoner'>;
 
-/// Check if a summoner name is available
+console.log({ mySummoner });
+```
+
+### Check if a summoner name is available
+
+```ts
 const getNameIsAvailable = hexgate
   .build('/lol-summoner/v1/check-name-availability/{name}')
   .method('get')
@@ -26,6 +36,5 @@ const getNameIsAvailable = hexgate
 const nameIsAvailable = (await getNameIsAvailable({ name: `${mySummoner.displayName}` }))
   .data satisfies UnwrapResponse<'GetLolSummonerV1CheckNameAvailabilityNewSummonersByName'>;
 
-/// OUTPUT
-console.log({ mySummoner, nameIsAvailable });
+console.log({ nameIsAvailable });
 ```
