@@ -9,7 +9,7 @@
 ```ts
 import { Connection } from 'hexgate'
 
-const client = new Connect({
+const client = new Connection({
   onStatusChange(status, prev) {
     client.logger.info({ status }, 'client status changed')
   } 
